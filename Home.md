@@ -3,13 +3,12 @@ You can also dockerize your helpdesk project to easily deploy your setup from wi
 To build an image, simply switch to your project's directory and run the following command:
 
 $ docker build -t {IMAGE_NAME} .
-
 Upon successfull execution, this will create a docker image with the specified tag using the -t option. You can use this image to deploy your helpdesk project using either docker run or docker-compose.
 
-# Deploying Containers
+Deploying Containers
 Containers can be launched using one of the two given methods:
 
-# Using Docker Run
+Using Docker Run
 You can simply launch a standalone container using the following command:
 
 # If you wish to use a local database within container
@@ -22,8 +21,7 @@ $ docker run -dit -p {AVAILABLE_PORT}:80 \
 
 # If you wish to use an external database outside container
 $ docker run -dit -p {AVAILABLE_PORT}:80 --name {CONTAINER_NAME} {IMAGE_NAME}
-
-# Using Docker Compose
+Using Docker Compose
 Create a configuration file docker-compose.yaml and set it's configuration details as follows:
 
 version: '3'
