@@ -3,6 +3,7 @@ You can also dockerize your helpdesk project to easily deploy your setup from wi
 To build an image, simply switch to your project's directory and run the following command:
 
 $ docker build -t {IMAGE_NAME} .
+
 Upon successfull execution, this will create a docker image with the specified tag using the -t option. You can use this image to deploy your helpdesk project using either docker run or docker-compose.
 
 Deploying Containers
