@@ -1,14 +1,3 @@
-Dockerize helpdesk project
-sanjeev edited this page on Feb 14, 2020 · 1 revision
- Pages 2
-Find a Page…
-Home
-Dockerize helpdesk project
-Deploying Containers
-Using Docker Run
-Using Docker Compose
-Clone this wiki locally
-https://github.com/uvdesk/community-skeleton.wiki.git
 You can also dockerize your helpdesk project to easily deploy your setup from within a docker container.
 
 To build an image, simply switch to your project's directory and run the following command:
